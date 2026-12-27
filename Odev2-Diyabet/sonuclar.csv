@@ -1,0 +1,7 @@
+﻿Deney / Senaryo,TN,FP,FN,TP,Precision,Recall,Specificity,F1,AUC
+0. Baz Model (Orijinal deep1.py),18283,17,568,1132,0.985,0.666,0.999,0.795,0.977
+1. Encoding: drop_first=False,18245,55,536,1164,0.955,0.685,0.997,0.798,0.977
+2. Doğrulama: 5 K-Fold CV (Tüm Veri),91453,47,2848,5652,0.992,0.665,0.999,0.796,0.976
+3. Ölçeklendirme: No Scaler,18300,0,1191,509,1.000,0.299,1.000,0.461,0.964
+4. Çıkış Aktivasyonu: Softmax,18283,17,558,1142,0.985,0.672,0.999,0.799,0.977
+5. Kayıp Fonksiyonu: MSE,18274,26,555,1145,0.978,0.674,0.999,0.798,0.975

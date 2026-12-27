@@ -1,0 +1,4 @@
+﻿Model,Learning Rate,Hidden Units,Test Accuracy,Test F1,Test LogLoss
+Orijinal (Baz),0.001,128-64,0.8747,0.8800,0.3086
+Param 1: LR=0.005,0.005,128-64,0.8668,0.8631,0.3699
+"Param 2: Katman=(256,128)",0.001,256-128,0.8759,0.8799,0.3083
