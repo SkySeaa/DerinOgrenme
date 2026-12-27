@@ -1,0 +1,1 @@
+Windows AMD64 | TensorFlow 2.18.1 | GPU [] | parti 128 | tur 20 | seed 42

@@ -2,6 +2,11 @@
 
 [Deney defteri](imdb_duygu_analizi.ipynb) · [Test sonuçları (CSV)](sonuclar.csv) · [Karşılaştırma grafiği](karsilastirma.png)
 
+## Ek deneyler
+
+- [LSTM deney raporu](LSTM/) ve [eğitim kodu](lstm.py) ile kelime dizilerinin sınıflandırılması
+- [Dropout laboratuvarı](../Lab-Jetson-TX2/) ile aynı TF-IDF ağının 20 tur boyunca izlenmesi
+
 ## Yöntem
 
 Olumlu ve olumsuz film yorumlarını ayırmak için eksik ve yinelenen kayıtlar çıkarıldı. Kalan 49.582 yorumun %20'si test için ayrıldı. Eğitim metinlerinden öğrenilen TF-IDF sözlüğü en fazla 3.000 özellik içeriyor. İki gizli katmanın her birinde ReLU ve %30 dropout kullanıldı. Her model dört tur eğitildi.

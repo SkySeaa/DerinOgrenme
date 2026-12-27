@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import random
 import numpy as np
 import pandas as pd
@@ -30,7 +31,9 @@ tf.random.set_seed(SEED)
 # 1. Veri Setini Yükleme ve Temizleme (NaN Korumalı)
 # =========================================================
 print("Veri seti yükleniyor...")
-df = pd.read_csv('diabetes_prediction_dataset.csv')
+KLASOR = Path(__file__).resolve().parent
+CIKTI = KLASOR / "yeniden_egitim"
+df = pd.read_csv(KLASOR / 'diabetes_prediction_dataset.csv')
 
 df['diabetes'] = pd.to_numeric(df['diabetes'], errors='coerce')
 df = df.dropna(subset=['diabetes']).copy()
@@ -229,8 +232,9 @@ def plot_pair_comparison(title, filename, res_a, cm_a, res_b, cm_b):
 
     fig.suptitle(title, fontsize=13, fontweight='bold', y=1.02)
     plt.tight_layout()
-    plt.savefig(filename, dpi=150, bbox_inches='tight')
-    plt.show()
+    CIKTI.mkdir(exist_ok=True)
+    plt.savefig(CIKTI / filename, dpi=150, bbox_inches='tight')
+    plt.close(fig)
 
 
 # =========================================================
@@ -334,5 +338,5 @@ for comp in comparisons:
 
 # Tüm 5 tabloyu tek bir CSV'de birleştir
 final_export_df = pd.concat(all_tables_export, ignore_index=True)
-final_export_df.to_csv('odev2_5_tablo_sonuclari.csv', index=False, encoding='utf-8-sig')
+final_export_df.to_csv(CIKTI / 'odev2_5_tablo_sonuclari.csv', index=False, encoding='utf-8-sig')
 print("\nTüm tablolar 'odev2_5_tablo_sonuclari.csv' ve 5 ayrı PNG dosyası olarak kaydedildi!")
