@@ -1,5 +1,7 @@
 # Ödev 1 · Sinir ağı ile regresyon
 
+[Meta-parametre analizinin ayrı sunumu](../Meta-Parametre/)
+
 [Eğitim kodu ve kayıtlı sonuçları içeren Jupyter Notebook](egitim.ipynb)
 
 [Etkileşimli analiz defterini aç](analiz.ipynb)
