@@ -5,7 +5,6 @@
 ## Ek deneyler
 
 - [LSTM deney raporu](LSTM/) ve [eğitim kodu](lstm.py) ile kelime dizilerinin sınıflandırılması
-- [Dropout laboratuvarı](../Lab-Jetson-TX2/) ile aynı TF-IDF ağının 20 tur boyunca izlenmesi
 
 ## Yöntem
 

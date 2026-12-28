@@ -1,5 +1,7 @@
 # Karaciğer hastalığı sınıflandırması
 
+[Beş katlı model karşılaştırması ve eğitim kodunu içeren Jupyter Notebook](egitim.ipynb)
+
 [Etkileşimli analiz defterini aç](analiz.ipynb)
 
 [Python kodu](karsilastirma.py) · [Kat başına sonuçlar](katlar.csv) · [Özet](sonuclar.csv) · [Veri](ilpd.csv)

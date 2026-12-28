@@ -1,5 +1,7 @@
 # Ödev 2 · Diyabet tahmini
 
+[Veri işleme, model eğitimi ve kayıtlı sonuçları içeren Jupyter Notebook](diyabet.ipynb)
+
 [Deney kodu](diyabet.py) · [Rapor (Word)](rapor.docx) · [Tüm metrikler (CSV)](sonuclar.csv)
 
 128, 64 ve 32 nöronlu üç gizli katmanla kurulan ağda beş değişiklik ayrı ayrı incelendi. Tablodaki değerler raporun sonuç bölümünden alındı. Deney adına tıklayarak ilgili karmaşıklık matrislerini açabilirsiniz.

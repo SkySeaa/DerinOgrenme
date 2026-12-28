@@ -1,5 +1,7 @@
 # Ödev 1 · Sinir ağı ile regresyon
 
+[Eğitim kodu ve kayıtlı sonuçları içeren Jupyter Notebook](egitim.ipynb)
+
 [Etkileşimli analiz defterini aç](analiz.ipynb)
 
 [Python kodu](regresyon.py) · [Genel rapor (PDF)](rapor.pdf) · [Aktivasyon raporu (Word)](aktivasyon.docx) · [Sonuç tablosu (CSV)](aktivasyon.csv)

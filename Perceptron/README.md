@@ -1,5 +1,7 @@
 # Perceptron ile OR kapısı
 
+[AND, OR ve tek örnek eğitimini hücre hücre gösteren Jupyter Notebook](perceptron.ipynb)
+
 [OR kapısı](or_kapisi.py) dört örneğin hatalarını toplar ve her tur sonunda ağırlıkları günceller. Başlangıç ağırlıkları rastgele seçildiği için öğrenme süresi değişebilir.
 
 | x₁ | x₂ | Hedef |

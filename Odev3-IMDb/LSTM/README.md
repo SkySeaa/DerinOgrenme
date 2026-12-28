@@ -1,5 +1,7 @@
 # IMDb yorumlarında LSTM deneyi
 
+[Model eğitimi ve kayıtlı sonuçları içeren Jupyter Notebook](egitim.ipynb)
+
 [Etkileşimli analiz defterini aç](analiz.ipynb)
 
 [Eğitim kodu](../lstm.py) · [Doğrulama ölçümleri](deneyler.csv) · [Test sonucu](test.csv)
